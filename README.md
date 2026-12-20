@@ -32,3 +32,8 @@ python train.py
 curl -X POST http://localhost:8000/predict -H "Content-Type: application/json" \
   -d '{"age":52,"sex":1,"cp":0,"trestbps":125,"chol":212,"fbs":0,"restecg":1,"thalach":168,"exang":0,"oldpeak":1.0,"slope":2,"ca":2,"thal":3}'
 ```
+## or onrender option (may take 10/15 seconds)
+```bash
+ $body = '{"age":52,"sex":1,"cp":0,"trestbps":125,"chol":212,"fbs":0,"restecg":1,"thalach":168,"exang":0,"oldpeak":1.0,"slope":2,"ca":2,"thal":3}'
+PS D:\SYNAPSE\heart-api> Invoke-RestMethod -Method Post -Uri "https://heart-api-e1w5.onrender.com/predict" -ContentType "application/json" -Body $body
+```
